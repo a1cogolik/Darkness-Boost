@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Darkness Boost — Cart</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <input type="checkbox" id="burger-toggle" class="burger-checkbox" />
+
+  <header>
+    <div class="header-inner">
+      <a href="services.html" class="logo">Darkness Boost</a>
+      <nav>
+        <a href="news.html">News</a>
+        <a href="services.html">Services</a>
+        <a href="contacts.html">Contacts</a>
+        <a href="cart.html">Cart</a>
+        <a href="join.html" class="btn-join">Join the team</a>
+      </nav>
+      <label for="burger-toggle" class="burger">
+        <span></span><span></span><span></span>
+      </label>
+    </div>
+  </header>
+
+  <div class="mobile-nav">
+    <a href="news.html">News</a>
+    <a href="services.html">Services</a>
+    <a href="contacts.html">Contacts</a>
+    <a href="cart.html">Cart</a>
+    <a href="join.html" class="btn-join">Join the team</a>
+  </div>
+  <main>
+    <h2 class="section-title">Cart</h2>
+
+    <div class="cart-layout">
+
+      <div class="cart-items">
+
+        <div class="cart-item cream-card">
+          <input type="checkbox" checked />
+          <img src="images/master.png" alt="Rank Master" />
+          <div class="cart-item-name">Rank<br>Master</div>
+          <div class="cart-qty">
+            <button>−</button>
+            <span>2</span>
+            <button>+</button>
+          </div>
+          <div class="cart-price">150$</div>
+          <div class="cart-price-old">200$</div>
+          <button class="cart-remove">✕</button>
+        </div>
+
+        <div class="cart-item cream-card">
+          <input type="checkbox" checked />
+          <img src="images/both.png" alt="Both Badges" />
+          <div class="cart-item-name">Both<br>Badges</div>
+          <div class="cart-qty">
+            <button>−</button>
+            <span>1</span>
+            <button>+</button>
+          </div>
+          <div class="cart-price">35$</div>
+          <div class="cart-price-old"></div>
+          <button class="cart-remove">✕</button>
+        </div>
+
+      </div>
+
+      <div class="cart-summary cream-card">
+        <h3>Your cart</h3>
+        <div class="cart-summary-row"><span>Rank Master</span><span>200$</span></div>
+        <div class="cart-summary-row"><span>Rank Master</span><span>200$</span></div>
+        <div class="cart-summary-row"><span>Both Badges</span><span>35$</span></div>
+        <hr style="border-color: var(--accent); margin: 10px 0;" />
+        <div class="cart-summary-row"><span>Products(3)</span><span>435$</span></div>
+        <div class="cart-summary-row discount"><span>Discount</span><span>-100$</span></div>
+        <div class="cart-summary-total">
+          <p>Total</p>
+          <p class="total-price">335$</p>
+        </div>
+        <button class="btn-action btn-order">To Order</button>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-icons">
+      <a href="#" class="footer-icon"><img src="images/tg.png" alt="Telegram" /></a>
+      <a href="#" class="footer-icon"><img src="images/vk.png" alt="VK" /></a>
+      <a href="#" class="footer-icon"><img src="images/ttv.png" alt="Twitch" /></a>
+    </div>
+  </footer>
+
+
+</body>
+</html>
